@@ -19,7 +19,7 @@
     },
     "repository": {
         "type": "git",
-        "url": "git+https://github.com/IBO-Umbrel/utranslate.git"
+        "url": "git+https://github.com/ibo-umbrel/utranslate.git"
     },
     "files": [
         "dist",
@@ -62,9 +62,9 @@
     "engines": {
         "node": ">=18"
     },
-    "homepage": "https://github.com/IBO-Umbrel/utranslate#readme",
+    "homepage": "https://github.com/ibo-umbrel/utranslate#readme",
     "bugs": {
-        "url": "https://github.com/IBO-Umbrel/utranslate/issues"
+        "url": "https://github.com/ibo-umbrel/utranslate/issues"
     },
     "publishConfig": {
         "access": "public",
